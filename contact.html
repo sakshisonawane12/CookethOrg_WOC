@@ -14,7 +14,7 @@
     <!-- <div id="navbar"></div> -->
      <nav>
         <div class="nav-container">
-          <a href="index.html"><img class="nav_logo" src="./public//navlogo.png" alt="logo"/></a>
+          <a href="index.html"><img class="nav_logo" src="./public/navlogo.png" alt="Cooketh Company logo"/></a>
           
           <ul class="nav-links" id="nav-links">
             <li><a href="index.html">Home</a></li>
@@ -36,14 +36,17 @@
 
       <p class="aboutContent" style="margin-bottom: 1.8em !important;" data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-duration="800">Whether you&apos;ve got a fully-baked product roadmap or just a wild idea scribbled on a napkin, we&apos;re down to build it with you. Got questions that slipped past the FAQs? Or maybe you just really love us and want to drop a few kind words (we won&apos;t stop you). Either way, our inbox is open and we&apos;re all ears.</p>
 
-      <p class="aboutContent" data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-duration="800">Or, you can also reach out to us at <b>cookethcompany@gmail.com</b></p>
+      <p class="aboutContent" data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-duration="800">Or, you can also reach out to us at <a href="mailto:cookethcompany@gmail.com"><b>cookethcompany@gmail.com</b></a></p>
     </div>
 
     <form id="contactForm" class="contact-right contact-form" data-aos="fade-left" data-aos-easing="ease-in-back" data-aos-duration="1200">
-      <input type="text" name="name" id="name" placeholder="Name" class="inputFont" required>
-      <input type="email" name="email" id="email" placeholder="Email" class="inputFont" required>
+     <label for="name" class="sr-only">Name</label>
+<input type="text" name="name" id="name" placeholder="Name" class="inputFont" required>
+      <label for="email" class="sr-only">Email</label>
+<input type="email" name="email" id="email" placeholder="Email" class="inputFont" required autocomplete="email">
+<label for="message" class="sr-only">Message</label>
       <textarea name="message" id="message" placeholder="Message" rows="4" class="inputFont" required></textarea>
-      <button class="submitBtn inoutFont" id="submitBtn" type="submit">
+     <button class="submitBtn inputFont" id="submitBtn" type="submit">
         <span id="btnText">Submit</span>
         <span id="btnLoader" class="loader"></span>
       </button>
